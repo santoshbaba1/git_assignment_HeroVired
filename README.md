@@ -219,5 +219,3 @@ Have been successfully implemented.
 
 ---
 
-### ✔ Prepared by: `Avinash Sain`
-### ✔ Batch: Hero Vired Batch 15
